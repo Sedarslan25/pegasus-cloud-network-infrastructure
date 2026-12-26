@@ -1,8 +1,21 @@
-# Cloud & Network Infrastructure Simulation
+# Pegasus · Ağ Altyapısı Simülasyonu
 
-A Cisco Packet Tracer and VirtualBox infrastructure-design project that models a secure, scalable airline enterprise network. The scenario connects headquarters and an airport branch through an OSPF-routed WAN and centralizes Web, Mail, and DNS services.
+**Cisco Packet Tracer üzerinde iki yerel ağı WAN omurgası ve OSPF yönlendirmesiyle birbirine bağlayan eğitim senaryosu.**
 
-> **Kısa Türkçe özet:** Genel merkez ile havalimanı şubesi arasındaki OSPF yönlendirmeli WAN’ı, sanallaştırma ortamını ve merkezi Web/Mail/DNS servislerini modelleyen bulut ve ağ altyapısı simülasyonu.
+Ayrı yerel ağlardaki iki uç cihazın haberleşebilmesi için yönlendiricilerin uzak ağlara nasıl ulaşacağını bilmesi gerekir. Bu laboratuvar, rotaların OSPF ile paylaşılmasını gösterir.
+
+![Ağ topolojisi ve bağlantı kontrolleri](docs/topoloji.png)
+
+## Örnek kullanım
+
+İki yerel ağın yönlendirme tablolarını karşılaştırın. Simülasyon içinde bir uçtan diğerine ping gönderip paketin izlediği yolu inceleyin. Proje akademik bir senaryodur ve şirketin gerçek altyapısını temsil etmez.
+
+## Çalıştırma
+
+Cisco Packet Tracer ile `Pegasus_Network_Projesi.pkt` dosyasını açın. Rapor ve ekran görüntülerine [docs](docs/) klasöründen ulaşabilirsiniz.
+
+<details>
+<summary>Teknik ayrıntılar ve kurulum notları</summary>
 
 ## Architecture
 
@@ -31,3 +44,5 @@ This is an academic infrastructure simulation for a company scenario. It does no
 ## Tools
 
 Cisco Packet Tracer, Oracle VM VirtualBox, OSPF, WAN routing, network services
+
+</details>
